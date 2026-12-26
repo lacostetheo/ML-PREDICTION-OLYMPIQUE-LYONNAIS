@@ -2,7 +2,7 @@
 
 Can a model predict football results better than Elo ratings or the bookmakers? This project tests it on the five major European leagues, with Olympique Lyonnais (OL) as the case study.
 
-**[Open the website](https://raw.githack.com/lacostetheo/ML-PREDICTION-OLYMPIQUE-LYONNAIS/main/site/ol-lab-standalone.html)**
+**[Open the website](https://lacostetheo.github.io/ML-PREDICTION-OLYMPIQUE-LYONNAIS/)**
 
 **[Read the paper (PDF)](reports/OL_ML_project.pdf)**
 
@@ -28,7 +28,7 @@ Can a model predict football results better than Elo ratings or the bookmakers? 
 
 | What | Where |
 |---|---|
-| Website, no install | [open it](https://raw.githack.com/lacostetheo/ML-PREDICTION-OLYMPIQUE-LYONNAIS/main/site/ol-lab-standalone.html), or download `site/ol-lab-standalone.html` and double-click it |
+| Website, no install | [open it](https://lacostetheo.github.io/ML-PREDICTION-OLYMPIQUE-LYONNAIS/), or download `site/ol-lab-standalone.html` and double-click it |
 | Paper, 13 pages | [`reports/OL_ML_project.pdf`](reports/OL_ML_project.pdf), written before Paris SG - Lyon, so its forecast for that match is a real pre-match forecast |
 | Paper rebuilt with the latest data | [`reports/OL_ML_project_updated.pdf`](reports/OL_ML_project_updated.pdf) |
 | Dashboard | `make dashboard` |

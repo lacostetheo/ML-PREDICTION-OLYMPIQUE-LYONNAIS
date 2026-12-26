@@ -44,7 +44,7 @@ class LogisticModel:
         self.pipe_ = make_pipeline(SimpleImputer(strategy="median", add_indicator=True),
                                    StandardScaler(), clf)
         self.pipe_.fit(df[self.cols], df["y"])
-        self.C_ = float(clf.C_[0])
+        self.C_ = float(np.ravel(clf.C_)[0])  # an array up to scikit-learn 1.9, a float from 1.10
         return self
 
     def predict_proba(self, df: pd.DataFrame) -> np.ndarray:

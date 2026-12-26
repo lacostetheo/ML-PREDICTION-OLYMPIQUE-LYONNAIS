@@ -1,7 +1,7 @@
 numpy>=2.0
 pandas>=2.2
 scipy>=1.13
-scikit-learn>=1.5
+scikit-learn>=1.5,<1.14  # LogisticRegressionCV(Cs=...) is removed in 1.14
 matplotlib>=3.8
 requests>=2.31
 pyarrow>=15
